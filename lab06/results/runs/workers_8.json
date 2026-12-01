@@ -1,0 +1,29 @@
+{
+  "run_name": "workers_8",
+  "mlflow_run_id": "b73a3eae485946409af6311d21ffeb3c",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5279286751140247,
+      "val_loss": 0.4427186216831207,
+      "val_acc": 0.8402,
+      "lr": 0.001,
+      "epoch_time_s": 41.99110660003498,
+      "samples_per_s": 1309.8011567990966
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3524357478488575,
+      "val_loss": 0.3340287433743477,
+      "val_acc": 0.8816,
+      "lr": 0.001,
+      "epoch_time_s": 9.938622299931012,
+      "samples_per_s": 5533.966211834188
+    }
+  ],
+  "stopped": false,
+  "rss_before_mb": 410.046875,
+  "peak_rss_mb": 471.5703125,
+  "test_loss": 0.33748316826820374,
+  "test_acc": 0.8772
+}

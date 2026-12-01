@@ -1,0 +1,63 @@
+{
+  "num_workers": 0,
+  "batch_size": 128,
+  "wall_s": 232.1435623000143,
+  "phase_ms": {
+    "data_loading": 14356.466,
+    "forward": 3094.469,
+    "backward": 4128.357,
+    "optimizer_step": 714.375
+  },
+  "top_ops": [
+    {
+      "op": "enumerate(DataLoader)#_SingleProcessDataLoaderIter.__next__",
+      "self_cpu_ms": 9247.55,
+      "calls": 431
+    },
+    {
+      "op": "aten::convolution_backward",
+      "self_cpu_ms": 2372.309,
+      "calls": 860
+    },
+    {
+      "op": "aten::max_pool2d_with_indices",
+      "self_cpu_ms": 1506.355,
+      "calls": 860
+    },
+    {
+      "op": "aten::mkldnn_convolution",
+      "self_cpu_ms": 932.123,
+      "calls": 860
+    },
+    {
+      "op": "aten::threshold_backward",
+      "self_cpu_ms": 904.572,
+      "calls": 860
+    },
+    {
+      "op": "aten::_to_copy",
+      "self_cpu_ms": 674.09,
+      "calls": 176180
+    },
+    {
+      "op": "aten::copy_",
+      "self_cpu_ms": 639.42,
+      "calls": 286610
+    },
+    {
+      "op": "aten::select",
+      "self_cpu_ms": 465.22,
+      "calls": 110000
+    },
+    {
+      "op": "aten::div",
+      "self_cpu_ms": 447.298,
+      "calls": 57580
+    },
+    {
+      "op": "aten::eq",
+      "self_cpu_ms": 357.809,
+      "calls": 55000
+    }
+  ]
+}
